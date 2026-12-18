@@ -36,9 +36,8 @@ Unlike traditional disk usage commands that repeatedly scan directories, Disk Ex
 
 Example:
 
-```markdown
+
 ![Disk Explorer Main Interface](screenshots/main.png)
-```
 
 ## Requirements
 
